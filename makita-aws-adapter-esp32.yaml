@@ -34,18 +34,23 @@ logger:
 
 # API is a requirement of the dashboard import.
 api:
+  reboot_timeout: 0s
 
 # OTA is required for Over-the-Air updating
 ota:
   - platform: esphome
 
 wifi:
+  reboot_timeout: 0s
   # Set up a wifi access point using the device name above
   ap:
 
 # In combination with the `ap` this allows the user
 # to provision wifi credentials to the device.
 captive_portal:
+
+web_server:
+  port: 80
 
 binary_sensor:
   - platform: template
